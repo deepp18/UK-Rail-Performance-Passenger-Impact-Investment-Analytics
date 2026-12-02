@@ -1,0 +1,376 @@
+period,period_start,period_end,operator_name,passenger_journeys_mn
+Apr 2011 to Mar 2012,Apr 2011,Mar 2012,avanti west coast,30.1954229199999
+Apr 2012 to Mar 2013,Apr 2012,Mar 2013,avanti west coast,30.37564357
+Apr 2013 to Mar 2014,Apr 2013,Mar 2014,avanti west coast,31.91128296
+Apr 2014 to Mar 2015,Apr 2014,Mar 2015,avanti west coast,34.54879508
+Apr 2015 to Mar 2016,Apr 2015,Mar 2016,avanti west coast,35.69795547
+Apr 2016 to Mar 2017,Apr 2016,Mar 2017,avanti west coast,37.72971197
+Apr 2017 to Mar 2018,Apr 2017,Mar 2018,avanti west coast,38.28510064
+Apr 2018 to Mar 2019,Apr 2018,Mar 2019,avanti west coast,39.4764643368232
+Apr 2019 to Mar 2020,Apr 2019,Mar 2020,avanti west coast,37.4751036503591
+Apr 2020 to Mar 2021,Apr 2020,Mar 2021,avanti west coast,6.15963671305135
+Apr 2021 to Mar 2022,Apr 2021,Mar 2022,avanti west coast,21.55689249
+Apr 2022 to Mar 2023,Apr 2022,Mar 2023,avanti west coast,26.58554682
+Apr 2023 to Mar 2024,Apr 2023,Mar 2024,avanti west coast,32.75464332
+Apr 2024 to Mar 2025,Apr 2024,Mar 2025,avanti west coast,34.90122105
+Apr 2025 to Mar 2026,Apr 2025,Mar 2026,avanti west coast,36.31789182
+Apr 2011 to Mar 2012,Apr 2011,Mar 2012,c2c,36.36941656
+Apr 2012 to Mar 2013,Apr 2012,Mar 2013,c2c,37.35630011
+Apr 2013 to Mar 2014,Apr 2013,Mar 2014,c2c,38.81585592
+Apr 2014 to Mar 2015,Apr 2014,Mar 2015,c2c,40.75261167
+Apr 2015 to Mar 2016,Apr 2015,Mar 2016,c2c,43.41922788
+Apr 2016 to Mar 2017,Apr 2016,Mar 2017,c2c,46.64468492
+Apr 2017 to Mar 2018,Apr 2017,Mar 2018,c2c,47.87364871
+Apr 2018 to Mar 2019,Apr 2018,Mar 2019,c2c,49.1425404
+Apr 2019 to Mar 2020,Apr 2019,Mar 2020,c2c,47.32308027
+Apr 2020 to Mar 2021,Apr 2020,Mar 2021,c2c,15.0123772448124
+Apr 2021 to Mar 2022,Apr 2021,Mar 2022,c2c,28.06151671
+Apr 2022 to Mar 2023,Apr 2022,Mar 2023,c2c,33.7749758
+Apr 2023 to Mar 2024,Apr 2023,Mar 2024,c2c,35.78687469
+Apr 2024 to Mar 2025,Apr 2024,Mar 2025,c2c,37.28614348
+Apr 2025 to Mar 2026,Apr 2025,Mar 2026,c2c,39.57881549
+Apr 2011 to Mar 2012,Apr 2011,Mar 2012,caledonian sleeper,
+Apr 2012 to Mar 2013,Apr 2012,Mar 2013,caledonian sleeper,
+Apr 2013 to Mar 2014,Apr 2013,Mar 2014,caledonian sleeper,
+Apr 2014 to Mar 2015,Apr 2014,Mar 2015,caledonian sleeper,-7e-08
+Apr 2015 to Mar 2016,Apr 2015,Mar 2016,caledonian sleeper,0.28205907
+Apr 2016 to Mar 2017,Apr 2016,Mar 2017,caledonian sleeper,0.32344748999996
+Apr 2017 to Mar 2018,Apr 2017,Mar 2018,caledonian sleeper,0.2986754
+Apr 2018 to Mar 2019,Apr 2018,Mar 2019,caledonian sleeper,0.30517996
+Apr 2019 to Mar 2020,Apr 2019,Mar 2020,caledonian sleeper,0.31489657
+Apr 2020 to Mar 2021,Apr 2020,Mar 2021,caledonian sleeper,0.0782897964628623
+Apr 2021 to Mar 2022,Apr 2021,Mar 2022,caledonian sleeper,0.22183632
+Apr 2022 to Mar 2023,Apr 2022,Mar 2023,caledonian sleeper,0.2654175
+Apr 2023 to Mar 2024,Apr 2023,Mar 2024,caledonian sleeper,0.305916219999999
+Apr 2024 to Mar 2025,Apr 2024,Mar 2025,caledonian sleeper,0.29659293
+Apr 2025 to Mar 2026,Apr 2025,Mar 2026,caledonian sleeper,0.29515592
+Apr 2011 to Mar 2012,Apr 2011,Mar 2012,chiltern railways,19.73761712
+Apr 2012 to Mar 2013,Apr 2012,Mar 2013,chiltern railways,21.35229227
+Apr 2013 to Mar 2014,Apr 2013,Mar 2014,chiltern railways,22.83933598
+Apr 2014 to Mar 2015,Apr 2014,Mar 2015,chiltern railways,23.55733253
+Apr 2015 to Mar 2016,Apr 2015,Mar 2016,chiltern railways,24.4767156
+Apr 2016 to Mar 2017,Apr 2016,Mar 2017,chiltern railways,26.4089553699999
+Apr 2017 to Mar 2018,Apr 2017,Mar 2018,chiltern railways,28.10404218
+Apr 2018 to Mar 2019,Apr 2018,Mar 2019,chiltern railways,29.32257678
+Apr 2019 to Mar 2020,Apr 2019,Mar 2020,chiltern railways,28.3909695766182
+Apr 2020 to Mar 2021,Apr 2020,Mar 2021,chiltern railways,4.61961188396922
+Apr 2021 to Mar 2022,Apr 2021,Mar 2022,chiltern railways,14.27431114
+Apr 2022 to Mar 2023,Apr 2022,Mar 2023,chiltern railways,19.33668009
+Apr 2023 to Mar 2024,Apr 2023,Mar 2024,chiltern railways,21.07063125
+Apr 2024 to Mar 2025,Apr 2024,Mar 2025,chiltern railways,22.91131845
+Apr 2025 to Mar 2026,Apr 2025,Mar 2026,chiltern railways,24.12903027
+Apr 2011 to Mar 2012,Apr 2011,Mar 2012,crosscountry,32.98748471
+Apr 2012 to Mar 2013,Apr 2012,Mar 2013,crosscountry,33.3525923699999
+Apr 2013 to Mar 2014,Apr 2013,Mar 2014,crosscountry,34.1647972699999
+Apr 2014 to Mar 2015,Apr 2014,Mar 2015,crosscountry,35.42740526
+Apr 2015 to Mar 2016,Apr 2015,Mar 2016,crosscountry,37.2173380199999
+Apr 2016 to Mar 2017,Apr 2016,Mar 2017,crosscountry,38.71393806
+Apr 2017 to Mar 2018,Apr 2017,Mar 2018,crosscountry,40.1407065699999
+Apr 2018 to Mar 2019,Apr 2018,Mar 2019,crosscountry,40.6319269079737
+Apr 2019 to Mar 2020,Apr 2019,Mar 2020,crosscountry,39.7757967349564
+Apr 2020 to Mar 2021,Apr 2020,Mar 2021,crosscountry,6.73739308247093
+Apr 2021 to Mar 2022,Apr 2021,Mar 2022,crosscountry,20.61989142
+Apr 2022 to Mar 2023,Apr 2022,Mar 2023,crosscountry,27.76676335
+Apr 2023 to Mar 2024,Apr 2023,Mar 2024,crosscountry,32.7624308
+Apr 2024 to Mar 2025,Apr 2024,Mar 2025,crosscountry,37.76884853
+Apr 2025 to Mar 2026,Apr 2025,Mar 2026,crosscountry,40.16495459
+Apr 2011 to Mar 2012,Apr 2011,Mar 2012,east midlands railway,23.87138202
+Apr 2012 to Mar 2013,Apr 2012,Mar 2013,east midlands railway,24.0895660799999
+Apr 2013 to Mar 2014,Apr 2013,Mar 2014,east midlands railway,24.1004085499999
+Apr 2014 to Mar 2015,Apr 2014,Mar 2015,east midlands railway,25.49111124257
+Apr 2015 to Mar 2016,Apr 2015,Mar 2016,east midlands railway,26.11159916954
+Apr 2016 to Mar 2017,Apr 2016,Mar 2017,east midlands railway,26.82678464
+Apr 2017 to Mar 2018,Apr 2017,Mar 2018,east midlands railway,27.1861883299999
+Apr 2018 to Mar 2019,Apr 2018,Mar 2019,east midlands railway,26.733801378304
+Apr 2019 to Mar 2020,Apr 2019,Mar 2020,east midlands railway,25.3884511610823
+Apr 2020 to Mar 2021,Apr 2020,Mar 2021,east midlands railway,5.06624547923645
+Apr 2021 to Mar 2022,Apr 2021,Mar 2022,east midlands railway,17.997428610008
+Apr 2022 to Mar 2023,Apr 2022,Mar 2023,east midlands railway,25.547260280004
+Apr 2023 to Mar 2024,Apr 2023,Mar 2024,east midlands railway,28.94134719
+Apr 2024 to Mar 2025,Apr 2024,Mar 2025,east midlands railway,31.5127687
+Apr 2025 to Mar 2026,Apr 2025,Mar 2026,east midlands railway,32.8811271
+Apr 2011 to Mar 2012,Apr 2011,Mar 2012,elizabeth line,
+Apr 2012 to Mar 2013,Apr 2012,Mar 2013,elizabeth line,
+Apr 2013 to Mar 2014,Apr 2013,Mar 2014,elizabeth line,
+Apr 2014 to Mar 2015,Apr 2014,Mar 2015,elizabeth line,
+Apr 2015 to Mar 2016,Apr 2015,Mar 2016,elizabeth line,37.46521298
+Apr 2016 to Mar 2017,Apr 2016,Mar 2017,elizabeth line,44.60699095
+Apr 2017 to Mar 2018,Apr 2017,Mar 2018,elizabeth line,42.37860096
+Apr 2018 to Mar 2019,Apr 2018,Mar 2019,elizabeth line,51.29232352
+Apr 2019 to Mar 2020,Apr 2019,Mar 2020,elizabeth line,55.50699581
+Apr 2020 to Mar 2021,Apr 2020,Mar 2021,elizabeth line,18.027843565105
+Apr 2021 to Mar 2022,Apr 2021,Mar 2022,elizabeth line,37.37167741
+Apr 2022 to Mar 2023,Apr 2022,Mar 2023,elizabeth line,143.14997962006
+Apr 2023 to Mar 2024,Apr 2023,Mar 2024,elizabeth line,220.272284351831
+Apr 2024 to Mar 2025,Apr 2024,Mar 2025,elizabeth line,242.86659419316
+Apr 2025 to Mar 2026,Apr 2025,Mar 2026,elizabeth line,257.410228314914
+Apr 2011 to Mar 2012,Apr 2011,Mar 2012,govia thameslink railway,273.8715609118
+Apr 2012 to Mar 2013,Apr 2012,Mar 2013,govia thameslink railway,277.686778054059
+Apr 2013 to Mar 2014,Apr 2013,Mar 2014,govia thameslink railway,299.6523107668
+Apr 2014 to Mar 2015,Apr 2014,Mar 2015,govia thameslink railway,312.356983944
+Apr 2015 to Mar 2016,Apr 2015,Mar 2016,govia thameslink railway,327.0075850906
+Apr 2016 to Mar 2017,Apr 2016,Mar 2017,govia thameslink railway,320.72420327623
+Apr 2017 to Mar 2018,Apr 2017,Mar 2018,govia thameslink railway,318.837054945209
+Apr 2018 to Mar 2019,Apr 2018,Mar 2019,govia thameslink railway,341.491260694199
+Apr 2019 to Mar 2020,Apr 2019,Mar 2020,govia thameslink railway,348.854218862871
+Apr 2020 to Mar 2021,Apr 2020,Mar 2021,govia thameslink railway,76.1042146223422
+Apr 2021 to Mar 2022,Apr 2021,Mar 2022,govia thameslink railway,179.000656326269
+Apr 2022 to Mar 2023,Apr 2022,Mar 2023,govia thameslink railway,250.372054171399
+Apr 2023 to Mar 2024,Apr 2023,Mar 2024,govia thameslink railway,278.9575964903
+Apr 2024 to Mar 2025,Apr 2024,Mar 2025,govia thameslink railway,297.957542247199
+Apr 2025 to Mar 2026,Apr 2025,Mar 2026,govia thameslink railway,315.973062371199
+Apr 2011 to Mar 2012,Apr 2011,Mar 2012,great western railway,95.6374283999999
+Apr 2012 to Mar 2013,Apr 2012,Mar 2013,great western railway,97.33808019
+Apr 2013 to Mar 2014,Apr 2013,Mar 2014,great western railway,99.6722217
+Apr 2014 to Mar 2015,Apr 2014,Mar 2015,great western railway,103.67818273
+Apr 2015 to Mar 2016,Apr 2015,Mar 2016,great western railway,103.947793
+Apr 2016 to Mar 2017,Apr 2016,Mar 2017,great western railway,104.90984584
+Apr 2017 to Mar 2018,Apr 2017,Mar 2018,great western railway,103.673747259999
+Apr 2018 to Mar 2019,Apr 2018,Mar 2019,great western railway,100.043994538706
+Apr 2019 to Mar 2020,Apr 2019,Mar 2020,great western railway,97.0393129835589
+Apr 2020 to Mar 2021,Apr 2020,Mar 2021,great western railway,17.9374798457474
+Apr 2021 to Mar 2022,Apr 2021,Mar 2022,great western railway,55.14233387
+Apr 2022 to Mar 2023,Apr 2022,Mar 2023,great western railway,77.1823711
+Apr 2023 to Mar 2024,Apr 2023,Mar 2024,great western railway,82.60717732
+Apr 2024 to Mar 2025,Apr 2024,Mar 2025,great western railway,89.02789596
+Apr 2025 to Mar 2026,Apr 2025,Mar 2026,great western railway,93.73552593
+Apr 2011 to Mar 2012,Apr 2011,Mar 2012,greater anglia,122.80998844948
+Apr 2012 to Mar 2013,Apr 2012,Mar 2013,greater anglia,126.40039476609
+Apr 2013 to Mar 2014,Apr 2013,Mar 2014,greater anglia,135.18769102001
+Apr 2014 to Mar 2015,Apr 2014,Mar 2015,greater anglia,143.420209871819
+Apr 2015 to Mar 2016,Apr 2015,Mar 2016,greater anglia,91.6892926386
+Apr 2016 to Mar 2017,Apr 2016,Mar 2017,greater anglia,82.0257155051
+Apr 2017 to Mar 2018,Apr 2017,Mar 2018,greater anglia,81.3373499354
+Apr 2018 to Mar 2019,Apr 2018,Mar 2019,greater anglia,84.9453078084999
+Apr 2019 to Mar 2020,Apr 2019,Mar 2020,greater anglia,84.9467514798175
+Apr 2020 to Mar 2021,Apr 2020,Mar 2021,greater anglia,19.0008922623838
+Apr 2021 to Mar 2022,Apr 2021,Mar 2022,greater anglia,49.584466537163
+Apr 2022 to Mar 2023,Apr 2022,Mar 2023,greater anglia,66.64215847005
+Apr 2023 to Mar 2024,Apr 2023,Mar 2024,greater anglia,76.35869296326
+Apr 2024 to Mar 2025,Apr 2024,Mar 2025,greater anglia,81.80868674487
+Apr 2025 to Mar 2026,Apr 2025,Mar 2026,greater anglia,87.9975009654799
+Apr 2011 to Mar 2012,Apr 2011,Mar 2012,london north eastern railway,18.90234576
+Apr 2012 to Mar 2013,Apr 2012,Mar 2013,london north eastern railway,19.04919381
+Apr 2013 to Mar 2014,Apr 2013,Mar 2014,london north eastern railway,19.90427671
+Apr 2014 to Mar 2015,Apr 2014,Mar 2015,london north eastern railway,20.6815431
+Apr 2015 to Mar 2016,Apr 2015,Mar 2016,london north eastern railway,21.07186866
+Apr 2016 to Mar 2017,Apr 2016,Mar 2017,london north eastern railway,21.65392581
+Apr 2017 to Mar 2018,Apr 2017,Mar 2018,london north eastern railway,21.7996502599999
+Apr 2018 to Mar 2019,Apr 2018,Mar 2019,london north eastern railway,22.28273181
+Apr 2019 to Mar 2020,Apr 2019,Mar 2020,london north eastern railway,21.2329806
+Apr 2020 to Mar 2021,Apr 2020,Mar 2021,london north eastern railway,4.22511909597171
+Apr 2021 to Mar 2022,Apr 2021,Mar 2022,london north eastern railway,17.6937516299999
+Apr 2022 to Mar 2023,Apr 2022,Mar 2023,london north eastern railway,23.43368591
+Apr 2023 to Mar 2024,Apr 2023,Mar 2024,london north eastern railway,24.17077008
+Apr 2024 to Mar 2025,Apr 2024,Mar 2025,london north eastern railway,26.63575908
+Apr 2025 to Mar 2026,Apr 2025,Mar 2026,london north eastern railway,28.71929463
+Apr 2011 to Mar 2012,Apr 2011,Mar 2012,london overground,102.56632896713
+Apr 2012 to Mar 2013,Apr 2012,Mar 2013,london overground,124.584195504439
+Apr 2013 to Mar 2014,Apr 2013,Mar 2014,london overground,135.717580686592
+Apr 2014 to Mar 2015,Apr 2014,Mar 2015,london overground,140.149890364635
+Apr 2015 to Mar 2016,Apr 2015,Mar 2016,london overground,183.159140715819
+Apr 2016 to Mar 2017,Apr 2016,Mar 2017,london overground,188.783183455926
+Apr 2017 to Mar 2018,Apr 2017,Mar 2018,london overground,189.763864882284
+Apr 2018 to Mar 2019,Apr 2018,Mar 2019,london overground,188.064665752699
+Apr 2019 to Mar 2020,Apr 2019,Mar 2020,london overground,186.044200747531
+Apr 2020 to Mar 2021,Apr 2020,Mar 2021,london overground,59.1956396264194
+Apr 2021 to Mar 2022,Apr 2021,Mar 2022,london overground,126.888455401417
+Apr 2022 to Mar 2023,Apr 2022,Mar 2023,london overground,157.067685344225
+Apr 2023 to Mar 2024,Apr 2023,Mar 2024,london overground,181.389152157478
+Apr 2024 to Mar 2025,Apr 2024,Mar 2025,london overground,180.364852016828
+Apr 2025 to Mar 2026,Apr 2025,Mar 2026,london overground,189.835596408142
+Apr 2011 to Mar 2012,Apr 2011,Mar 2012,merseyrail,32.5202416235
+Apr 2012 to Mar 2013,Apr 2012,Mar 2013,merseyrail,31.1543008059
+Apr 2013 to Mar 2014,Apr 2013,Mar 2014,merseyrail,31.9616074243999
+Apr 2014 to Mar 2015,Apr 2014,Mar 2015,merseyrail,33.0509702418
+Apr 2015 to Mar 2016,Apr 2015,Mar 2016,merseyrail,32.8587216972
+Apr 2016 to Mar 2017,Apr 2016,Mar 2017,merseyrail,32.7721911597
+Apr 2017 to Mar 2018,Apr 2017,Mar 2018,merseyrail,30.6454433991999
+Apr 2018 to Mar 2019,Apr 2018,Mar 2019,merseyrail,30.8023415399861
+Apr 2019 to Mar 2020,Apr 2019,Mar 2020,merseyrail,30.6364508656975
+Apr 2020 to Mar 2021,Apr 2020,Mar 2021,merseyrail,9.0245247785884
+Apr 2021 to Mar 2022,Apr 2021,Mar 2022,merseyrail,21.0402093383
+Apr 2022 to Mar 2023,Apr 2022,Mar 2023,merseyrail,25.4992496741
+Apr 2023 to Mar 2024,Apr 2023,Mar 2024,merseyrail,28.2849322311
+Apr 2024 to Mar 2025,Apr 2024,Mar 2025,merseyrail,29.888443684
+Apr 2025 to Mar 2026,Apr 2025,Mar 2026,merseyrail,31.5491025969999
+Apr 2011 to Mar 2012,Apr 2011,Mar 2012,northern trains,91.48542126
+Apr 2012 to Mar 2013,Apr 2012,Mar 2013,northern trains,89.80006666
+Apr 2013 to Mar 2014,Apr 2013,Mar 2014,northern trains,93.97377914
+Apr 2014 to Mar 2015,Apr 2014,Mar 2015,northern trains,96.37996607
+Apr 2015 to Mar 2016,Apr 2015,Mar 2016,northern trains,97.42387355
+Apr 2016 to Mar 2017,Apr 2016,Mar 2017,northern trains,107.69503198
+Apr 2017 to Mar 2018,Apr 2017,Mar 2018,northern trains,103.32168068
+Apr 2018 to Mar 2019,Apr 2018,Mar 2019,northern trains,101.338180314099
+Apr 2019 to Mar 2020,Apr 2019,Mar 2020,northern trains,107.990662657482
+Apr 2020 to Mar 2021,Apr 2020,Mar 2021,northern trains,21.9138662369561
+Apr 2021 to Mar 2022,Apr 2021,Mar 2022,northern trains,67.4928464
+Apr 2022 to Mar 2023,Apr 2022,Mar 2023,northern trains,81.3628920299999
+Apr 2023 to Mar 2024,Apr 2023,Mar 2024,northern trains,85.06910822
+Apr 2024 to Mar 2025,Apr 2024,Mar 2025,northern trains,91.77770545
+Apr 2025 to Mar 2026,Apr 2025,Mar 2026,northern trains,99.5561247999999
+Apr 2011 to Mar 2012,Apr 2011,Mar 2012,scotrail,81.1178030854999
+Apr 2012 to Mar 2013,Apr 2012,Mar 2013,scotrail,83.25269521
+Apr 2013 to Mar 2014,Apr 2013,Mar 2014,scotrail,86.33848542981
+Apr 2014 to Mar 2015,Apr 2014,Mar 2015,scotrail,92.680221093814
+Apr 2015 to Mar 2016,Apr 2015,Mar 2016,scotrail,93.8330635604299
+Apr 2016 to Mar 2017,Apr 2016,Mar 2017,scotrail,94.23777651068
+Apr 2017 to Mar 2018,Apr 2017,Mar 2018,scotrail,97.77529959
+Apr 2018 to Mar 2019,Apr 2018,Mar 2019,scotrail,97.77778575
+Apr 2019 to Mar 2020,Apr 2019,Mar 2020,scotrail,96.4246481599999
+Apr 2020 to Mar 2021,Apr 2020,Mar 2021,scotrail,14.3848731037473
+Apr 2021 to Mar 2022,Apr 2021,Mar 2022,scotrail,46.69482426
+Apr 2022 to Mar 2023,Apr 2022,Mar 2023,scotrail,63.6858751
+Apr 2023 to Mar 2024,Apr 2023,Mar 2024,scotrail,81.14871722
+Apr 2024 to Mar 2025,Apr 2024,Mar 2025,scotrail,84.70515952
+Apr 2025 to Mar 2026,Apr 2025,Mar 2026,scotrail,90.81316958
+Apr 2011 to Mar 2012,Apr 2011,Mar 2012,south western railway,208.79643259001
+Apr 2012 to Mar 2013,Apr 2012,Mar 2013,south western railway,210.830541769999
+Apr 2013 to Mar 2014,Apr 2013,Mar 2014,south western railway,222.793466199999
+Apr 2014 to Mar 2015,Apr 2014,Mar 2015,south western railway,229.90505355
+Apr 2015 to Mar 2016,Apr 2015,Mar 2016,south western railway,237.57162198
+Apr 2016 to Mar 2017,Apr 2016,Mar 2017,south western railway,229.94716555
+Apr 2017 to Mar 2018,Apr 2017,Mar 2018,south western railway,211.815354924933
+Apr 2018 to Mar 2019,Apr 2018,Mar 2019,south western railway,215.97911236
+Apr 2019 to Mar 2020,Apr 2019,Mar 2020,south western railway,203.659760294937
+Apr 2020 to Mar 2021,Apr 2020,Mar 2021,south western railway,45.6800900238811
+Apr 2021 to Mar 2022,Apr 2021,Mar 2022,south western railway,108.54109759
+Apr 2022 to Mar 2023,Apr 2022,Mar 2023,south western railway,138.36236428
+Apr 2023 to Mar 2024,Apr 2023,Mar 2024,south western railway,153.248915019999
+Apr 2024 to Mar 2025,Apr 2024,Mar 2025,south western railway,165.62204805
+Apr 2025 to Mar 2026,Apr 2025,Mar 2026,south western railway,171.89926651
+Apr 2011 to Mar 2012,Apr 2011,Mar 2012,southeastern,165.46390297
+Apr 2012 to Mar 2013,Apr 2012,Mar 2013,southeastern,169.3188943799
+Apr 2013 to Mar 2014,Apr 2013,Mar 2014,southeastern,178.644063219999
+Apr 2014 to Mar 2015,Apr 2014,Mar 2015,southeastern,185.803852659999
+Apr 2015 to Mar 2016,Apr 2015,Mar 2016,southeastern,181.6517005
+Apr 2016 to Mar 2017,Apr 2016,Mar 2017,southeastern,182.42112947
+Apr 2017 to Mar 2018,Apr 2017,Mar 2018,southeastern,176.24310903
+Apr 2018 to Mar 2019,Apr 2018,Mar 2019,southeastern,183.24893319
+Apr 2019 to Mar 2020,Apr 2019,Mar 2020,southeastern,179.49315595
+Apr 2020 to Mar 2021,Apr 2020,Mar 2021,southeastern,40.1650382094743
+Apr 2021 to Mar 2022,Apr 2021,Mar 2022,southeastern,97.78325205
+Apr 2022 to Mar 2023,Apr 2022,Mar 2023,southeastern,117.51702986
+Apr 2023 to Mar 2024,Apr 2023,Mar 2024,southeastern,128.37477433
+Apr 2024 to Mar 2025,Apr 2024,Mar 2025,southeastern,137.91038444
+Apr 2025 to Mar 2026,Apr 2025,Mar 2026,southeastern,143.43287711
+Apr 2011 to Mar 2012,Apr 2011,Mar 2012,tfw rail,28.42213785
+Apr 2012 to Mar 2013,Apr 2012,Mar 2013,tfw rail,28.9886330199999
+Apr 2013 to Mar 2014,Apr 2013,Mar 2014,tfw rail,29.90069392
+Apr 2014 to Mar 2015,Apr 2014,Mar 2015,tfw rail,30.75219307
+Apr 2015 to Mar 2016,Apr 2015,Mar 2016,tfw rail,31.49616418
+Apr 2016 to Mar 2017,Apr 2016,Mar 2017,tfw rail,32.25596628
+Apr 2017 to Mar 2018,Apr 2017,Mar 2018,tfw rail,32.9355097
+Apr 2018 to Mar 2019,Apr 2018,Mar 2019,tfw rail,33.4505577894367
+Apr 2019 to Mar 2020,Apr 2019,Mar 2020,tfw rail,31.8354125702209
+Apr 2020 to Mar 2021,Apr 2020,Mar 2021,tfw rail,5.02137603141371
+Apr 2021 to Mar 2022,Apr 2021,Mar 2022,tfw rail,17.64757355
+Apr 2022 to Mar 2023,Apr 2022,Mar 2023,tfw rail,23.15811445
+Apr 2023 to Mar 2024,Apr 2023,Mar 2024,tfw rail,26.24608972
+Apr 2024 to Mar 2025,Apr 2024,Mar 2025,tfw rail,31.30993221
+Apr 2025 to Mar 2026,Apr 2025,Mar 2026,tfw rail,34.46846461
+Apr 2011 to Mar 2012,Apr 2011,Mar 2012,transpennine express,24.8187987178199
+Apr 2012 to Mar 2013,Apr 2012,Mar 2013,transpennine express,24.9163374308499
+Apr 2013 to Mar 2014,Apr 2013,Mar 2014,transpennine express,26.07853848937
+Apr 2014 to Mar 2015,Apr 2014,Mar 2015,transpennine express,28.5545114492479
+Apr 2015 to Mar 2016,Apr 2015,Mar 2016,transpennine express,29.36850205191
+Apr 2016 to Mar 2017,Apr 2016,Mar 2017,transpennine express,26.751113006277
+Apr 2017 to Mar 2018,Apr 2017,Mar 2018,transpennine express,27.8508152731299
+Apr 2018 to Mar 2019,Apr 2018,Mar 2019,transpennine express,29.2467302593537
+Apr 2019 to Mar 2020,Apr 2019,Mar 2020,transpennine express,28.5878912045818
+Apr 2020 to Mar 2021,Apr 2020,Mar 2021,transpennine express,5.39600463298394
+Apr 2021 to Mar 2022,Apr 2021,Mar 2022,transpennine express,16.1724150546
+Apr 2022 to Mar 2023,Apr 2022,Mar 2023,transpennine express,19.2084985269599
+Apr 2023 to Mar 2024,Apr 2023,Mar 2024,transpennine express,23.4696351197504
+Apr 2024 to Mar 2025,Apr 2024,Mar 2025,transpennine express,27.5237304552466
+Apr 2025 to Mar 2026,Apr 2025,Mar 2026,transpennine express,28.5214964399999
+Apr 2011 to Mar 2012,Apr 2011,Mar 2012,west midlands trains,59.47685564
+Apr 2012 to Mar 2013,Apr 2012,Mar 2013,west midlands trains,60.5010996
+Apr 2013 to Mar 2014,Apr 2013,Mar 2014,west midlands trains,64.02120184
+Apr 2014 to Mar 2015,Apr 2014,Mar 2015,west midlands trains,65.27042907
+Apr 2015 to Mar 2016,Apr 2015,Mar 2016,west midlands trains,69.6016179299999
+Apr 2016 to Mar 2017,Apr 2016,Mar 2017,west midlands trains,73.5675604
+Apr 2017 to Mar 2018,Apr 2017,Mar 2018,west midlands trains,74.9299106599999
+Apr 2018 to Mar 2019,Apr 2018,Mar 2019,west midlands trains,78.6874602567912
+Apr 2019 to Mar 2020,Apr 2019,Mar 2020,west midlands trains,79.5427819691297
+Apr 2020 to Mar 2021,Apr 2020,Mar 2021,west midlands trains,13.6179488470264
+Apr 2021 to Mar 2022,Apr 2021,Mar 2022,west midlands trains,42.38500905
+Apr 2022 to Mar 2023,Apr 2022,Mar 2023,west midlands trains,56.23330712
+Apr 2023 to Mar 2024,Apr 2023,Mar 2024,west midlands trains,61.81986725
+Apr 2024 to Mar 2025,Apr 2024,Mar 2025,west midlands trains,67.6742134199999
+Apr 2025 to Mar 2026,Apr 2025,Mar 2026,west midlands trains,72.7677813
+Apr 2011 to Mar 2012,Apr 2011,Mar 2012,grand central,0.769663929999999
+Apr 2012 to Mar 2013,Apr 2012,Mar 2013,grand central,0.960327509999999
+Apr 2013 to Mar 2014,Apr 2013,Mar 2014,grand central,1.0913975
+Apr 2014 to Mar 2015,Apr 2014,Mar 2015,grand central,1.28917477
+Apr 2015 to Mar 2016,Apr 2015,Mar 2016,grand central,1.39684479999999
+Apr 2016 to Mar 2017,Apr 2016,Mar 2017,grand central,1.43893829
+Apr 2017 to Mar 2018,Apr 2017,Mar 2018,grand central,1.38902452999999
+Apr 2018 to Mar 2019,Apr 2018,Mar 2019,grand central,1.50526899
+Apr 2019 to Mar 2020,Apr 2019,Mar 2020,grand central,1.40764223999999
+Apr 2020 to Mar 2021,Apr 2020,Mar 2021,grand central,0.166401735381641
+Apr 2021 to Mar 2022,Apr 2021,Mar 2022,grand central,1.02723772
+Apr 2022 to Mar 2023,Apr 2022,Mar 2023,grand central,1.5938345
+Apr 2023 to Mar 2024,Apr 2023,Mar 2024,grand central,1.76110195
+Apr 2024 to Mar 2025,Apr 2024,Mar 2025,grand central,1.71604651
+Apr 2025 to Mar 2026,Apr 2025,Mar 2026,grand central,1.78020386
+Apr 2011 to Mar 2012,Apr 2011,Mar 2012,heathrow express,5.701162625
+Apr 2012 to Mar 2013,Apr 2012,Mar 2013,heathrow express,5.627317342
+Apr 2013 to Mar 2014,Apr 2013,Mar 2014,heathrow express,5.83759581
+Apr 2014 to Mar 2015,Apr 2014,Mar 2015,heathrow express,5.839616764
+Apr 2015 to Mar 2016,Apr 2015,Mar 2016,heathrow express,5.824680995
+Apr 2016 to Mar 2017,Apr 2016,Mar 2017,heathrow express,6.038832
+Apr 2017 to Mar 2018,Apr 2017,Mar 2018,heathrow express,6.380404
+Apr 2018 to Mar 2019,Apr 2018,Mar 2019,heathrow express,6.202574012
+Apr 2019 to Mar 2020,Apr 2019,Mar 2020,heathrow express,5.822825
+Apr 2020 to Mar 2021,Apr 2020,Mar 2021,heathrow express,0.2733
+Apr 2021 to Mar 2022,Apr 2021,Mar 2022,heathrow express,1.783396
+Apr 2022 to Mar 2023,Apr 2022,Mar 2023,heathrow express,4.710825793
+Apr 2023 to Mar 2024,Apr 2023,Mar 2024,heathrow express,4.537829
+Apr 2024 to Mar 2025,Apr 2024,Mar 2025,heathrow express,4.283792
+Apr 2025 to Mar 2026,Apr 2025,Mar 2026,heathrow express,4.560492
+Apr 2011 to Mar 2012,Apr 2011,Mar 2012,hull trains,0.72096961
+Apr 2012 to Mar 2013,Apr 2012,Mar 2013,hull trains,0.73535798
+Apr 2013 to Mar 2014,Apr 2013,Mar 2014,hull trains,0.77415905
+Apr 2014 to Mar 2015,Apr 2014,Mar 2015,hull trains,0.817289819999999
+Apr 2015 to Mar 2016,Apr 2015,Mar 2016,hull trains,0.94610281
+Apr 2016 to Mar 2017,Apr 2016,Mar 2017,hull trains,0.99862474
+Apr 2017 to Mar 2018,Apr 2017,Mar 2018,hull trains,1.03301549
+Apr 2018 to Mar 2019,Apr 2018,Mar 2019,hull trains,1.01090076
+Apr 2019 to Mar 2020,Apr 2019,Mar 2020,hull trains,1.0457897818955
+Apr 2020 to Mar 2021,Apr 2020,Mar 2021,hull trains,0.077299706485865
+Apr 2021 to Mar 2022,Apr 2021,Mar 2022,hull trains,0.76179565
+Apr 2022 to Mar 2023,Apr 2022,Mar 2023,hull trains,1.14998187
+Apr 2023 to Mar 2024,Apr 2023,Mar 2024,hull trains,1.43094946
+Apr 2024 to Mar 2025,Apr 2024,Mar 2025,hull trains,1.57121721
+Apr 2025 to Mar 2026,Apr 2025,Mar 2026,hull trains,1.59083633
+Apr 2011 to Mar 2012,Apr 2011,Mar 2012,lumoeast coast,
+Apr 2012 to Mar 2013,Apr 2012,Mar 2013,lumoeast coast,
+Apr 2013 to Mar 2014,Apr 2013,Mar 2014,lumoeast coast,
+Apr 2014 to Mar 2015,Apr 2014,Mar 2015,lumoeast coast,
+Apr 2015 to Mar 2016,Apr 2015,Mar 2016,lumoeast coast,
+Apr 2016 to Mar 2017,Apr 2016,Mar 2017,lumoeast coast,
+Apr 2017 to Mar 2018,Apr 2017,Mar 2018,lumoeast coast,
+Apr 2018 to Mar 2019,Apr 2018,Mar 2019,lumoeast coast,
+Apr 2019 to Mar 2020,Apr 2019,Mar 2020,lumoeast coast,
+Apr 2020 to Mar 2021,Apr 2020,Mar 2021,lumoeast coast,
+Apr 2021 to Mar 2022,Apr 2021,Mar 2022,lumoeast coast,0.31915864
+Apr 2022 to Mar 2023,Apr 2022,Mar 2023,lumoeast coast,1.14593149
+Apr 2023 to Mar 2024,Apr 2023,Mar 2024,lumoeast coast,1.25897395
+Apr 2024 to Mar 2025,Apr 2024,Mar 2025,lumoeast coast,1.38321077
+Apr 2025 to Mar 2026,Apr 2025,Mar 2026,lumoeast coast,1.49029383
+Apr 2011 to Mar 2012,Apr 2011,Mar 2012,wrexham and shropshire railway company,0.03368068
+Apr 2012 to Mar 2013,Apr 2012,Mar 2013,wrexham and shropshire railway company,1.848e-05
+Apr 2013 to Mar 2014,Apr 2013,Mar 2014,wrexham and shropshire railway company,
+Apr 2014 to Mar 2015,Apr 2014,Mar 2015,wrexham and shropshire railway company,
+Apr 2015 to Mar 2016,Apr 2015,Mar 2016,wrexham and shropshire railway company,
+Apr 2016 to Mar 2017,Apr 2016,Mar 2017,wrexham and shropshire railway company,
+Apr 2017 to Mar 2018,Apr 2017,Mar 2018,wrexham and shropshire railway company,
+Apr 2018 to Mar 2019,Apr 2018,Mar 2019,wrexham and shropshire railway company,
+Apr 2019 to Mar 2020,Apr 2019,Mar 2020,wrexham and shropshire railway company,
+Apr 2020 to Mar 2021,Apr 2020,Mar 2021,wrexham and shropshire railway company,
+Apr 2021 to Mar 2022,Apr 2021,Mar 2022,wrexham and shropshire railway company,
+Apr 2022 to Mar 2023,Apr 2022,Mar 2023,wrexham and shropshire railway company,
+Apr 2023 to Mar 2024,Apr 2023,Mar 2024,wrexham and shropshire railway company,
+Apr 2024 to Mar 2025,Apr 2024,Mar 2025,wrexham and shropshire railway company,
+Apr 2025 to Mar 2026,Apr 2025,Mar 2026,wrexham and shropshire railway company,

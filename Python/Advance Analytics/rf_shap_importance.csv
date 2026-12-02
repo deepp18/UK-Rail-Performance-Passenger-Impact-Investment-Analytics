@@ -1,0 +1,16 @@
+feature,mean_abs_shap
+nr_on_toc_network_management_other,26604.99526131873
+toc_on_self_traincrew,6017.661206256434
+nr_on_toc_external,3217.229865526385
+nr_on_toc_non_track_assets,2659.6970993142686
+toc_on_self_stations,1434.1670625955167
+toc_on_self_fleet,1334.7632038145239
+toc_on_toc_stations,1010.5147983691271
+toc_on_self_toc_other,825.8848824588167
+toc_on_toc_toc_other,588.5817496731281
+nr_on_toc_track,547.1235357388907
+toc_on_toc_fleet,401.94297973197564
+toc_on_self_operations,362.2982454800078
+toc_on_toc_operations,330.74947882011753
+toc_on_toc_traincrew,319.7578567649162
+nr_on_toc_severe_weather,187.20354076720542

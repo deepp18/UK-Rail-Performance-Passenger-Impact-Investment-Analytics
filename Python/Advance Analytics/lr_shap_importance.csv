@@ -1,0 +1,4 @@
+feature,mean_abs_shap
+trains_arriving_within_15_mins_perc,2.5895778643384264
+trains_arriving_within_3_mins_perc,0.4607859186438417
+quarterly_cancellations_percentage,0.2686992959768468
